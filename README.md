@@ -56,6 +56,8 @@ above equation.
 The marginal contribution is calculated for each permutation
 likewise, and the Shapley Value is derived by averaging all of these marginal contributions.
 
+> **Note:** This package counts a negative marginal contribution as zero. In $2 \leftarrow 0 \leftarrow 1$, Client 0 joining Client 2 lowers the accuracy from 80 to 75, so Client 0 gets 0 instead of -5. Client 1 is then measured from 80, so it gets 10 instead of 15. When this happens, the results differ from the standard Shapley Value.
+
 ## Usage
 
 ```python 
